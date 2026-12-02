@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="aws_robomaker_residential_Trash_01">
+  <compiler angle="radian" inertiafromgeom="auto" />
+  <asset>
+    <mesh file="meshes/aws_Trash_01_collision_part1.obj" name="aws_robomaker_residential_Trash_01_collision_part1_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Trash_01_collision_part2.obj" name="aws_robomaker_residential_Trash_01_collision_part2_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Trash_01_collision_part3.obj" name="aws_robomaker_residential_Trash_01_collision_part3_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Trash_01_collision_part4.obj" name="aws_robomaker_residential_Trash_01_collision_part4_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Trash_01_collision_part5.obj" name="aws_robomaker_residential_Trash_01_collision_part5_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Trash_01_collision_part6.obj" name="aws_robomaker_residential_Trash_01_collision_part6_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Trash_01_collision_part7.obj" name="aws_robomaker_residential_Trash_01_collision_part7_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Trash_01_collision_part8.obj" name="aws_robomaker_residential_Trash_01_collision_part8_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Trash_01_collision_part9.obj" name="aws_robomaker_residential_Trash_01_collision_part9_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Trash_01_collision_part10.obj" name="aws_robomaker_residential_Trash_01_collision_part10_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Trash_01_collision_part11.obj" name="aws_robomaker_residential_Trash_01_collision_part11_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Trash_01_collision_part12.obj" name="aws_robomaker_residential_Trash_01_collision_part12_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Trash_01_collision_part13.obj" name="aws_robomaker_residential_Trash_01_collision_part13_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Trash_01_collision_part14.obj" name="aws_robomaker_residential_Trash_01_collision_part14_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Trash_01_collision_part15.obj" name="aws_robomaker_residential_Trash_01_collision_part15_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Trash_01_collision_part16.obj" name="aws_robomaker_residential_Trash_01_collision_part16_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Trash_01.obj" name="aws_robomaker_residential_Trash_01_aws_Trash_01_mesh" scale="0.010000 0.010000 0.010000" />
+    <texture name="tex_aws_robomaker_residential_Trash_01_aws_Trash_01" file="materials/textures/aws_Trash_01.png" type="2d" />
+    <material name="aws_robomaker_residential_Trash_01_aws_Trash_01" texture="tex_aws_robomaker_residential_Trash_01_aws_Trash_01" />
+  </asset>
+  <worldbody>
+    <body name="aws_robomaker_residential_Trash_01_Trash_01_001" pos="0.796238 2.360151 0.011" quat="0.7071067811865476 0.0 0.0 0.7071067811865475">
+      <inertial pos="-0.000162 -0.000772 0.154937" quat="0.427262 -0.003880 -0.007163 0.904091" mass="0.1" diaginertia="0.0016438999 0.0016346936 0.0011506016" />
+      <!-- collision: aws_Trash_01_collision.obj split into 16 convex pieces by CoACD (single-mesh convex hull was 2.1x the real volume) -->
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part1_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part2_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part3_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part4_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part5_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part6_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part7_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part8_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part9_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part10_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part11_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part12_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part13_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part14_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part15_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part16_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_aws_Trash_01_mesh" material="aws_robomaker_residential_Trash_01_aws_Trash_01" class="visual" />
+    </body>
+    <body name="aws_robomaker_residential_Trash_01_Trash_01_002" pos="-1.00058 -8.704151 0.011" quat="0.7071067811865476 0.0 0.0 0.7071067811865475">
+      <inertial pos="-0.000162 -0.000772 0.154937" quat="0.427262 -0.003880 -0.007163 0.904091" mass="0.1" diaginertia="0.0016438999 0.0016346936 0.0011506016" />
+      <!-- collision: aws_Trash_01_collision.obj split into 16 convex pieces by CoACD (single-mesh convex hull was 2.1x the real volume) -->
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part1_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part2_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part3_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part4_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part5_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part6_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part7_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part8_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part9_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part10_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part11_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part12_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part13_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part14_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part15_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_collision_part16_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Trash_01_aws_Trash_01_mesh" material="aws_robomaker_residential_Trash_01_aws_Trash_01" class="visual" />
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="aws_robomaker_residential_CoffeeTable_01">
+  <compiler angle="radian" inertiafromgeom="auto" />
+  <asset>
+    <mesh file="meshes/aws_CoffeeTable_01.obj" name="aws_robomaker_residential_CoffeeTable_01_aws_CoffeeTable_01_mesh" scale="0.010000 0.010000 0.010000" />
+    <texture name="tex_aws_robomaker_residential_CoffeeTable_01_aws_CoffeeTable_01" file="materials/textures/aws_CoffeeTable_01.png" type="2d" />
+    <material name="aws_robomaker_residential_CoffeeTable_01_aws_CoffeeTable_01" texture="tex_aws_robomaker_residential_CoffeeTable_01_aws_CoffeeTable_01" />
+  </asset>
+  <worldbody>
+    <body name="aws_robomaker_residential_CoffeeTable_01_CoffeeTable_01_001" pos="1.733438 1.512301 0.041983" quat="0.7035624231956371 0.0 0.0 0.7106334615447567">
+      <inertial pos="-0.151070 -0.073063 0.160000" quat="-0.045933 0.705613 0.045933 0.705613" mass="21.7" diaginertia="3.46985 2.9800007 0.98065769" />
+      <!-- collision: exact axis-aligned box decomposition of aws_CoffeeTable_01_collision.obj (9 boxes; its convex hull is 2.3x the real volume) -->
+      <geom type="box" class="collision" pos="0.0050 0.0050 0.0100" size="0.6650 0.3350 0.0100" />
+      <geom type="box" class="collision" pos="0.0050 -0.3200 0.1700" size="0.6650 0.0100 0.1500" />
+      <geom type="box" class="collision" pos="-0.3100 -0.1500 0.1700" size="0.3500 0.1600 0.1500" />
+      <geom type="box" class="collision" pos="0.0050 0.1750 0.3100" size="0.6650 0.1650 0.0100" />
+      <geom type="box" class="collision" pos="-0.3250 0.3250 0.1600" size="0.3350 0.0150 0.1400" />
+      <geom type="box" class="collision" pos="-0.0050 0.1600 0.1600" size="0.0150 0.1500 0.1400" />
+      <geom type="box" class="collision" pos="0.3550 -0.1500 0.3100" size="0.3150 0.1600 0.0100" />
+      <geom type="box" class="collision" pos="0.3550 0.0050 0.1600" size="0.3150 0.0050 0.1400" />
+      <geom type="box" class="collision" pos="0.6500 0.1750 0.1600" size="0.0200 0.1650 0.1400" />
+      <geom type="mesh" mesh="aws_robomaker_residential_CoffeeTable_01_aws_CoffeeTable_01_mesh" material="aws_robomaker_residential_CoffeeTable_01_aws_CoffeeTable_01" class="visual" />
+    </body>
+  </worldbody>
+</mujoco>

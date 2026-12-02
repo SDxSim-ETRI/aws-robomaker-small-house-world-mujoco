@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="aws_robomaker_residential_KitchenUtensils_01">
+  <compiler angle="radian" inertiafromgeom="auto" />
+  <asset>
+    <mesh file="meshes/aws_KitchenUtensils_01_collision_part1.obj" name="aws_robomaker_residential_KitchenUtensils_01_collision_part1_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_KitchenUtensils_01_collision_part2.obj" name="aws_robomaker_residential_KitchenUtensils_01_collision_part2_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_KitchenUtensils_01_collision_part3.obj" name="aws_robomaker_residential_KitchenUtensils_01_collision_part3_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_KitchenUtensils_01_collision_part4.obj" name="aws_robomaker_residential_KitchenUtensils_01_collision_part4_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_KitchenUtensils_01_collision_part5.obj" name="aws_robomaker_residential_KitchenUtensils_01_collision_part5_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_KitchenUtensils_01_collision_part6.obj" name="aws_robomaker_residential_KitchenUtensils_01_collision_part6_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_KitchenUtensils_01_collision_part7.obj" name="aws_robomaker_residential_KitchenUtensils_01_collision_part7_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_KitchenUtensils_01_collision_part8.obj" name="aws_robomaker_residential_KitchenUtensils_01_collision_part8_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_KitchenUtensils_01_collision_part9.obj" name="aws_robomaker_residential_KitchenUtensils_01_collision_part9_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_KitchenUtensils_01.obj" name="aws_robomaker_residential_KitchenUtensils_01_aws_KitchenUtensils_01_mesh" scale="0.010000 0.010000 0.010000" />
+    <texture name="tex_aws_robomaker_residential_KitchenUtensils_01_aws_KitchenUtensils_01" file="materials/textures/aws_KitchenUtensils_01.png" type="2d" />
+    <material name="aws_robomaker_residential_KitchenUtensils_01_aws_KitchenUtensils_01" texture="tex_aws_robomaker_residential_KitchenUtensils_01_aws_KitchenUtensils_01" />
+  </asset>
+  <worldbody>
+    <body name="aws_robomaker_residential_KitchenUtensils_01_KitchenUtensils_01_001" pos="5.021261 9.285478 1.141805" quat="0.7071067811865476 0.0 0.0 0.7071067811865475">
+      <inertial pos="-0.004338 0.060465 0.188377" quat="0.921252 0.388419 -0.020332 0.003382" mass="1" diaginertia="0.028950629 0.0197907 0.0097034807" />
+      <!-- collision: aws_KitchenUtensils_01_collision.obj split into 9 convex pieces by connected component (single-mesh convex hull was 3.6x the real volume) -->
+      <geom type="mesh" mesh="aws_robomaker_residential_KitchenUtensils_01_collision_part1_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_KitchenUtensils_01_collision_part2_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_KitchenUtensils_01_collision_part3_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_KitchenUtensils_01_collision_part4_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_KitchenUtensils_01_collision_part5_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_KitchenUtensils_01_collision_part6_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_KitchenUtensils_01_collision_part7_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_KitchenUtensils_01_collision_part8_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_KitchenUtensils_01_collision_part9_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_KitchenUtensils_01_aws_KitchenUtensils_01_mesh" material="aws_robomaker_residential_KitchenUtensils_01_aws_KitchenUtensils_01" class="visual" />
+    </body>
+  </worldbody>
+</mujoco>

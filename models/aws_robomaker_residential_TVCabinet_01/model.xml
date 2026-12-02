@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="aws_robomaker_residential_TVCabinet_01">
+  <compiler angle="radian" inertiafromgeom="auto" />
+  <asset>
+    <mesh file="meshes/aws_TVCabinet_01.obj" name="aws_robomaker_residential_TVCabinet_01_aws_TVCabinet_01_mesh" scale="0.010000 0.010000 0.010000" />
+    <texture name="tex_aws_robomaker_residential_TVCabinet_01_aws_TVCabinet_01" file="materials/textures/aws_TVCabinet_01.png" type="2d" />
+    <material name="aws_robomaker_residential_TVCabinet_01_aws_TVCabinet_01" texture="tex_aws_robomaker_residential_TVCabinet_01_aws_TVCabinet_01" />
+  </asset>
+  <worldbody>
+    <body name="aws_robomaker_residential_TVCabinet_01_TVCabinet_01_001" pos="5.183576 0.629509 -0.017049" quat="-0.004201824238356522 0.0 0.0 0.9999911722975708">
+      <inertial pos="-0.003929 -0.150355 0.323482" quat="0.488308 0.484070 -0.511166 0.515695" mass="59.2" diaginertia="33.267275 32.350008 2.3499227" />
+      <!-- collision: exact axis-aligned box decomposition of aws_TVCabinet_01_collision.obj (8 boxes; its convex hull is 1.4x the real volume) -->
+      <geom type="box" class="collision" pos="-0.0100 0.0000 0.1750" size="0.2800 1.4000 0.0350" />
+      <geom type="box" class="collision" pos="-0.0100 -0.2100 0.3600" size="0.2800 1.1900 0.1500" />
+      <geom type="box" class="collision" pos="-0.2500 -1.3550 0.0800" size="0.0400 0.0350 0.0600" />
+      <geom type="box" class="collision" pos="0.0100 1.0300 0.4550" size="0.3000 0.0500 0.0550" />
+      <geom type="box" class="collision" pos="-0.2500 1.3300 0.0800" size="0.0400 0.0300 0.0600" />
+      <geom type="box" class="collision" pos="0.2250 -1.3600 0.0800" size="0.0350 0.0300 0.0600" />
+      <geom type="box" class="collision" pos="0.2250 1.3300 0.0800" size="0.0350 0.0300 0.0600" />
+      <geom type="box" class="collision" pos="0.2900 -0.2100 0.4550" size="0.0200 1.1900 0.0550" />
+      <geom type="mesh" mesh="aws_robomaker_residential_TVCabinet_01_aws_TVCabinet_01_mesh" material="aws_robomaker_residential_TVCabinet_01_aws_TVCabinet_01" class="visual" />
+    </body>
+  </worldbody>
+</mujoco>

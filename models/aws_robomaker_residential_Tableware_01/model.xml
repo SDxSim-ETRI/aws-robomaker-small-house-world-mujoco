@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="aws_robomaker_residential_Tableware_01">
+  <compiler angle="radian" inertiafromgeom="auto" />
+  <asset>
+    <mesh file="meshes/aws_Tableware_01_collision_part1.obj" name="aws_robomaker_residential_Tableware_01_collision_part1_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Tableware_01_collision_part2.obj" name="aws_robomaker_residential_Tableware_01_collision_part2_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Tableware_01_collision_part3.obj" name="aws_robomaker_residential_Tableware_01_collision_part3_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Tableware_01_collision_part4.obj" name="aws_robomaker_residential_Tableware_01_collision_part4_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Tableware_01_collision_part5.obj" name="aws_robomaker_residential_Tableware_01_collision_part5_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Tableware_01_collision_part6.obj" name="aws_robomaker_residential_Tableware_01_collision_part6_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_Tableware_01.obj" name="aws_robomaker_residential_Tableware_01_aws_Tableware_01_mesh" scale="0.010000 0.010000 0.010000" />
+    <texture name="tex_aws_robomaker_residential_Tableware_01_aws_Tableware_01" file="materials/textures/aws_Tableware_01.png" type="2d" />
+    <material name="aws_robomaker_residential_Tableware_01_aws_Tableware_01" texture="tex_aws_robomaker_residential_Tableware_01_aws_Tableware_01" />
+  </asset>
+  <worldbody>
+    <body name="aws_robomaker_residential_Tableware_01_Tableware_01_001" pos="-0.982767 7.15317 0.817812" quat="0.2696392425663956 0.0003030185557283372 -0.0007276568590673273 0.9629610882914588">
+      <inertial pos="0.028488 0.004101 0.091963" quat="0.581686 0.406095 0.330936 0.622261" mass="1" diaginertia="0.010542462 0.0095858882 0.0064645227" />
+      <!-- collision: aws_Tableware_01_collision.obj split into 6 convex pieces by connected component (single-mesh convex hull was 1.3x the real volume) -->
+      <geom type="mesh" mesh="aws_robomaker_residential_Tableware_01_collision_part1_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Tableware_01_collision_part2_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Tableware_01_collision_part3_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Tableware_01_collision_part4_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Tableware_01_collision_part5_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Tableware_01_collision_part6_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_Tableware_01_aws_Tableware_01_mesh" material="aws_robomaker_residential_Tableware_01_aws_Tableware_01" class="visual" />
+    </body>
+  </worldbody>
+</mujoco>

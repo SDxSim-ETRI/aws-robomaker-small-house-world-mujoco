@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="aws_robomaker_residential_SofaC_01">
+  <compiler angle="radian" inertiafromgeom="auto" />
+  <asset>
+    <mesh file="meshes/aws_SofaC_01_collision_part1.obj" name="aws_robomaker_residential_SofaC_01_collision_part1_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part2.obj" name="aws_robomaker_residential_SofaC_01_collision_part2_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part3.obj" name="aws_robomaker_residential_SofaC_01_collision_part3_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part4.obj" name="aws_robomaker_residential_SofaC_01_collision_part4_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part5.obj" name="aws_robomaker_residential_SofaC_01_collision_part5_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part6.obj" name="aws_robomaker_residential_SofaC_01_collision_part6_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part7.obj" name="aws_robomaker_residential_SofaC_01_collision_part7_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part8.obj" name="aws_robomaker_residential_SofaC_01_collision_part8_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part9.obj" name="aws_robomaker_residential_SofaC_01_collision_part9_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part10.obj" name="aws_robomaker_residential_SofaC_01_collision_part10_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part11.obj" name="aws_robomaker_residential_SofaC_01_collision_part11_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part12.obj" name="aws_robomaker_residential_SofaC_01_collision_part12_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part13.obj" name="aws_robomaker_residential_SofaC_01_collision_part13_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part14.obj" name="aws_robomaker_residential_SofaC_01_collision_part14_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part15.obj" name="aws_robomaker_residential_SofaC_01_collision_part15_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part16.obj" name="aws_robomaker_residential_SofaC_01_collision_part16_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part17.obj" name="aws_robomaker_residential_SofaC_01_collision_part17_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part18.obj" name="aws_robomaker_residential_SofaC_01_collision_part18_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part19.obj" name="aws_robomaker_residential_SofaC_01_collision_part19_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part20.obj" name="aws_robomaker_residential_SofaC_01_collision_part20_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part21.obj" name="aws_robomaker_residential_SofaC_01_collision_part21_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part22.obj" name="aws_robomaker_residential_SofaC_01_collision_part22_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part23.obj" name="aws_robomaker_residential_SofaC_01_collision_part23_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part24.obj" name="aws_robomaker_residential_SofaC_01_collision_part24_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part25.obj" name="aws_robomaker_residential_SofaC_01_collision_part25_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part26.obj" name="aws_robomaker_residential_SofaC_01_collision_part26_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part27.obj" name="aws_robomaker_residential_SofaC_01_collision_part27_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part28.obj" name="aws_robomaker_residential_SofaC_01_collision_part28_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part29.obj" name="aws_robomaker_residential_SofaC_01_collision_part29_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part30.obj" name="aws_robomaker_residential_SofaC_01_collision_part30_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part31.obj" name="aws_robomaker_residential_SofaC_01_collision_part31_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part32.obj" name="aws_robomaker_residential_SofaC_01_collision_part32_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part33.obj" name="aws_robomaker_residential_SofaC_01_collision_part33_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part34.obj" name="aws_robomaker_residential_SofaC_01_collision_part34_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part35.obj" name="aws_robomaker_residential_SofaC_01_collision_part35_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part36.obj" name="aws_robomaker_residential_SofaC_01_collision_part36_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part37.obj" name="aws_robomaker_residential_SofaC_01_collision_part37_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part38.obj" name="aws_robomaker_residential_SofaC_01_collision_part38_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part39.obj" name="aws_robomaker_residential_SofaC_01_collision_part39_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01_collision_part40.obj" name="aws_robomaker_residential_SofaC_01_collision_part40_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_SofaC_01.obj" name="aws_robomaker_residential_SofaC_01_aws_SofaC_01_mesh" scale="0.010000 0.010000 0.010000" />
+    <texture name="tex_aws_robomaker_residential_SofaC_01_aws_SofaC_01" file="materials/textures/aws_SofaC_01.png" type="2d" />
+    <material name="aws_robomaker_residential_SofaC_01_aws_SofaC_01" texture="tex_aws_robomaker_residential_SofaC_01_aws_SofaC_01" />
+  </asset>
+  <worldbody>
+    <body name="aws_robomaker_residential_SofaC_01_SofaC_01_001" pos="1.902792 0.330699 0.065992" quat="-0.0004683365854308841 0.0 0.0 0.9999998903304154">
+      <inertial pos="-0.312172 0.298308 0.339830" quat="0.667532 0.301460 -0.637450 0.239123" mass="40" diaginertia="35.393908 27.870072 12.012365" />
+      <!-- collision: aws_SofaC_01_collision.obj split into 40 convex pieces by CoACD (single-mesh convex hull was 2.3x the real volume) -->
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part1_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part2_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part3_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part4_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part5_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part6_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part7_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part8_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part9_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part10_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part11_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part12_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part13_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part14_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part15_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part16_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part17_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part18_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part19_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part20_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part21_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part22_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part23_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part24_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part25_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part26_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part27_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part28_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part29_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part30_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part31_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part32_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part33_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part34_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part35_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part36_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part37_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part38_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part39_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_collision_part40_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_SofaC_01_aws_SofaC_01_mesh" material="aws_robomaker_residential_SofaC_01_aws_SofaC_01" class="visual" />
+    </body>
+  </worldbody>
+</mujoco>

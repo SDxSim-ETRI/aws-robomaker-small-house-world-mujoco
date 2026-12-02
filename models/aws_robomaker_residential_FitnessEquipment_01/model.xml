@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="aws_robomaker_residential_FitnessEquipment_01">
+  <compiler angle="radian" inertiafromgeom="auto" />
+  <asset>
+    <mesh file="meshes/aws_FitnessEquipment_01_collision_part1.obj" name="aws_robomaker_residential_FitnessEquipment_01_collision_part1_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_FitnessEquipment_01_collision_part2.obj" name="aws_robomaker_residential_FitnessEquipment_01_collision_part2_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_FitnessEquipment_01_collision_part3.obj" name="aws_robomaker_residential_FitnessEquipment_01_collision_part3_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_FitnessEquipment_01_collision_part4.obj" name="aws_robomaker_residential_FitnessEquipment_01_collision_part4_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_FitnessEquipment_01_collision_part5.obj" name="aws_robomaker_residential_FitnessEquipment_01_collision_part5_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_FitnessEquipment_01_collision_part6.obj" name="aws_robomaker_residential_FitnessEquipment_01_collision_part6_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_FitnessEquipment_01_collision_part7.obj" name="aws_robomaker_residential_FitnessEquipment_01_collision_part7_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_FitnessEquipment_01.obj" name="aws_robomaker_residential_FitnessEquipment_01_aws_FitnessEquipment_01_mesh" scale="0.010000 0.010000 0.010000" />
+    <texture name="tex_aws_robomaker_residential_FitnessEquipment_01_aws_FitnessEquipment_01" file="materials/textures/aws_FitnessEquipment_01.png" type="2d" />
+    <material name="aws_robomaker_residential_FitnessEquipment_01_aws_FitnessEquipment_01" texture="tex_aws_robomaker_residential_FitnessEquipment_01_aws_FitnessEquipment_01" />
+  </asset>
+  <worldbody>
+    <body name="aws_robomaker_residential_FitnessEquipment_01_FitnessEquipment_01_001" pos="-3.169104 3.48472 0.003168" quat="0.7071067811865476 0.0 0.0 0.7071067811865475">
+      <inertial pos="0.200944 -0.005946 0.362411" quat="0.425450 0.426383 -0.563777 0.565107" mass="80" diaginertia="21.095555 18.432878 9.6954142" />
+      <!-- collision: aws_FitnessEquipment_01_collision.obj split into 7 convex pieces by connected component (single-mesh convex hull was 8.8x the real volume) -->
+      <geom type="mesh" mesh="aws_robomaker_residential_FitnessEquipment_01_collision_part1_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_FitnessEquipment_01_collision_part2_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_FitnessEquipment_01_collision_part3_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_FitnessEquipment_01_collision_part4_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_FitnessEquipment_01_collision_part5_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_FitnessEquipment_01_collision_part6_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_FitnessEquipment_01_collision_part7_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_FitnessEquipment_01_aws_FitnessEquipment_01_mesh" material="aws_robomaker_residential_FitnessEquipment_01_aws_FitnessEquipment_01" class="visual" />
+    </body>
+  </worldbody>
+</mujoco>

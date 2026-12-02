@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="aws_robomaker_residential_ShoeRack_01">
+  <compiler angle="radian" inertiafromgeom="auto" />
+  <asset>
+    <mesh file="meshes/aws_ShoeRack_01.obj" name="aws_robomaker_residential_ShoeRack_01_aws_ShoeRack_01_mesh" scale="0.010000 0.010000 0.010000" />
+    <texture name="tex_aws_robomaker_residential_ShoeRack_01_aws_ShoeRack_01" file="materials/textures/aws_ShoeRack_01.png" type="2d" />
+    <material name="aws_robomaker_residential_ShoeRack_01_aws_ShoeRack_01" texture="tex_aws_robomaker_residential_ShoeRack_01_aws_ShoeRack_01" />
+  </asset>
+  <worldbody>
+    <body name="aws_robomaker_residential_ShoeRack_01_ShoeRack_01_001" pos="5.173566 4.297978 0.0" quat="0.7071067811865476 0.0 0.0 0.7071067811865475">
+      <inertial pos="0.000000 0.004437 0.569312" quat="1.000000 0.000000 0.000000 0.000000" mass="6" diaginertia="0.69976903 1.0563693 0.45339977" />
+      <!-- collision: exact axis-aligned box decomposition of aws_ShoeRack_01_collision.obj (26 boxes; its convex hull is 9.1x the real volume) -->
+      <geom type="box" class="collision" pos="-0.4350 0.0050 0.5700" size="0.0150 0.1550 0.5700" />
+      <geom type="box" class="collision" pos="0.0150 0.0000 0.0550" size="0.4350 0.1500 0.0250" />
+      <geom type="box" class="collision" pos="0.0150 0.0000 0.3550" size="0.4350 0.1500 0.0150" />
+      <geom type="box" class="collision" pos="0.0150 0.0000 0.6700" size="0.4350 0.1500 0.0200" />
+      <geom type="box" class="collision" pos="0.0150 0.0000 0.9800" size="0.4350 0.1500 0.0200" />
+      <geom type="box" class="collision" pos="0.0100 0.1250 0.3850" size="0.4300 0.0150 0.0150" />
+      <geom type="box" class="collision" pos="0.0100 0.1250 1.0100" size="0.4300 0.0150 0.0100" />
+      <geom type="box" class="collision" pos="0.0100 0.1300 0.0900" size="0.4300 0.0100 0.0100" />
+      <geom type="box" class="collision" pos="0.0100 0.1300 0.7000" size="0.4300 0.0100 0.0100" />
+      <geom type="box" class="collision" pos="0.4250 0.0050 0.0150" size="0.0150 0.1550 0.0150" />
+      <geom type="box" class="collision" pos="0.4250 -0.0150 0.2100" size="0.0150 0.1350 0.1300" />
+      <geom type="box" class="collision" pos="0.4250 -0.0200 0.5100" size="0.0150 0.1300 0.1400" />
+      <geom type="box" class="collision" pos="0.4250 -0.0150 0.8250" size="0.0150 0.1350 0.1350" />
+      <geom type="box" class="collision" pos="0.4250 -0.0200 1.0700" size="0.0150 0.1300 0.0700" />
+      <geom type="box" class="collision" pos="0.4250 0.1350 0.5250" size="0.0150 0.0250 0.1250" />
+      <geom type="box" class="collision" pos="0.4250 0.1350 1.0800" size="0.0150 0.0250 0.0600" />
+      <geom type="box" class="collision" pos="0.4250 0.1400 0.2200" size="0.0150 0.0200 0.1200" />
+      <geom type="box" class="collision" pos="0.4250 0.1400 0.8350" size="0.0150 0.0200 0.1250" />
+      <geom type="box" class="collision" pos="0.4250 0.1500 0.0900" size="0.0150 0.0100 0.0100" />
+      <geom type="box" class="collision" pos="0.4250 0.1500 0.3850" size="0.0150 0.0100 0.0150" />
+      <geom type="box" class="collision" pos="0.4250 0.1500 0.7000" size="0.0150 0.0100 0.0100" />
+      <geom type="box" class="collision" pos="0.4250 0.1500 1.0100" size="0.0150 0.0100 0.0100" />
+      <geom type="box" class="collision" pos="0.4250 0.1550 0.0550" size="0.0150 0.0050 0.0250" />
+      <geom type="box" class="collision" pos="0.4250 0.1550 0.3550" size="0.0150 0.0050 0.0150" />
+      <geom type="box" class="collision" pos="0.4250 0.1550 0.6700" size="0.0150 0.0050 0.0200" />
+      <geom type="box" class="collision" pos="0.4250 0.1550 0.9800" size="0.0150 0.0050 0.0200" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ShoeRack_01_aws_ShoeRack_01_mesh" material="aws_robomaker_residential_ShoeRack_01_aws_ShoeRack_01" class="visual" />
+    </body>
+  </worldbody>
+</mujoco>

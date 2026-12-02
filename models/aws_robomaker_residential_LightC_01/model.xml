@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="aws_robomaker_residential_LightC_01">
+  <compiler angle="radian" inertiafromgeom="auto" />
+  <asset>
+    <mesh file="meshes/aws_LightC_01_collision_part1.obj" name="aws_robomaker_residential_LightC_01_collision_part1_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_LightC_01_collision_part2.obj" name="aws_robomaker_residential_LightC_01_collision_part2_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_LightC_01.obj" name="aws_robomaker_residential_LightC_01_aws_LightC_01_mesh" scale="0.010000 0.010000 0.010000" />
+    <texture name="tex_aws_robomaker_residential_LightC_01_aws_LightC_01" file="materials/textures/aws_LightC_01.png" type="2d" />
+    <material name="aws_robomaker_residential_LightC_01_aws_LightC_01" texture="tex_aws_robomaker_residential_LightC_01_aws_LightC_01" />
+  </asset>
+  <worldbody>
+    <body name="aws_robomaker_residential_LightC_01_LightC_01_001" pos="5.444371 1.769567 2.0" quat="0.7071067811865476 0.0 0.0 0.7071067811865475">
+      <inertial pos="0.000941 0.017559 0.097984" quat="0.998843 -0.014310 0.006114 0.045493" mass="1" diaginertia="0.0029817536 0.002924076 0.0010473466" />
+      <!-- collision: aws_LightC_01_collision.obj split into 2 convex pieces by connected component (single-mesh convex hull was 1.2x the real volume) -->
+      <geom type="mesh" mesh="aws_robomaker_residential_LightC_01_collision_part1_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_LightC_01_collision_part2_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_LightC_01_aws_LightC_01_mesh" material="aws_robomaker_residential_LightC_01_aws_LightC_01" class="visual" />
+    </body>
+    <body name="aws_robomaker_residential_LightC_01_LightC_01_002" pos="5.444371 -0.138245 2.0" quat="0.7071067811865476 0.0 0.0 0.7071067811865475">
+      <inertial pos="0.000941 0.017559 0.097984" quat="0.998843 -0.014310 0.006114 0.045493" mass="1" diaginertia="0.0029817536 0.002924076 0.0010473466" />
+      <!-- collision: aws_LightC_01_collision.obj split into 2 convex pieces by connected component (single-mesh convex hull was 1.2x the real volume) -->
+      <geom type="mesh" mesh="aws_robomaker_residential_LightC_01_collision_part1_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_LightC_01_collision_part2_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_LightC_01_aws_LightC_01_mesh" material="aws_robomaker_residential_LightC_01_aws_LightC_01" class="visual" />
+    </body>
+  </worldbody>
+</mujoco>

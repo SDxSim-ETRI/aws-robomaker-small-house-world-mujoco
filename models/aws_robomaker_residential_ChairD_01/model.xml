@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="aws_robomaker_residential_ChairD_01">
+  <compiler angle="radian" inertiafromgeom="auto" />
+  <asset>
+    <mesh file="meshes/aws_ChairD_01_collision_part1.obj" name="aws_robomaker_residential_ChairD_01_collision_part1_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_ChairD_01_collision_part2.obj" name="aws_robomaker_residential_ChairD_01_collision_part2_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_ChairD_01_collision_part3.obj" name="aws_robomaker_residential_ChairD_01_collision_part3_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_ChairD_01_collision_part4.obj" name="aws_robomaker_residential_ChairD_01_collision_part4_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_ChairD_01_collision_part5.obj" name="aws_robomaker_residential_ChairD_01_collision_part5_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_ChairD_01_collision_part6.obj" name="aws_robomaker_residential_ChairD_01_collision_part6_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_ChairD_01_collision_part7.obj" name="aws_robomaker_residential_ChairD_01_collision_part7_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_ChairD_01_collision_part8.obj" name="aws_robomaker_residential_ChairD_01_collision_part8_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_ChairD_01_collision_part9.obj" name="aws_robomaker_residential_ChairD_01_collision_part9_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_ChairD_01_collision_part10.obj" name="aws_robomaker_residential_ChairD_01_collision_part10_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_ChairD_01_collision_part11.obj" name="aws_robomaker_residential_ChairD_01_collision_part11_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_ChairD_01_collision_part12.obj" name="aws_robomaker_residential_ChairD_01_collision_part12_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_ChairD_01_collision_part13.obj" name="aws_robomaker_residential_ChairD_01_collision_part13_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_ChairD_01_collision_part14.obj" name="aws_robomaker_residential_ChairD_01_collision_part14_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_ChairD_01_collision_part15.obj" name="aws_robomaker_residential_ChairD_01_collision_part15_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_ChairD_01_collision_part16.obj" name="aws_robomaker_residential_ChairD_01_collision_part16_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_ChairD_01_collision_part17.obj" name="aws_robomaker_residential_ChairD_01_collision_part17_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_ChairD_01_collision_part18.obj" name="aws_robomaker_residential_ChairD_01_collision_part18_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_ChairD_01_collision_part19.obj" name="aws_robomaker_residential_ChairD_01_collision_part19_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_ChairD_01_collision_part20.obj" name="aws_robomaker_residential_ChairD_01_collision_part20_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_ChairD_01_collision_part21.obj" name="aws_robomaker_residential_ChairD_01_collision_part21_mesh" scale="0.010000 0.010000 0.010000" />
+    <mesh file="meshes/aws_ChairD_01.obj" name="aws_robomaker_residential_ChairD_01_aws_ChairD_01_mesh" scale="0.010000 0.010000 0.010000" />
+    <texture name="tex_aws_robomaker_residential_ChairD_01_aws_ChairD_01" file="materials/textures/aws_ChairD_01.png" type="2d" />
+    <material name="aws_robomaker_residential_ChairD_01_aws_ChairD_01" texture="tex_aws_robomaker_residential_ChairD_01_aws_ChairD_01" />
+  </asset>
+  <worldbody>
+    <body name="aws_robomaker_residential_ChairD_01_ChairD_01_001" pos="-4.104456 -1.380775 0.0" quat="0.7071067811865476 0.0 0.0 0.7071067811865475">
+      <inertial pos="-0.005218 -0.001443 0.324152" quat="0.663119 -0.163245 -0.160159 0.712722" mass="4.5" diaginertia="0.31383318 0.30898824 0.14913154" />
+      <!-- collision: aws_ChairD_01_collision.obj split into 21 convex pieces by CoACD (single-mesh convex hull was 2.9x the real volume) -->
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part1_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part2_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part3_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part4_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part5_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part6_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part7_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part8_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part9_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part10_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part11_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part12_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part13_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part14_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part15_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part16_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part17_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part18_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part19_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part20_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part21_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_aws_ChairD_01_mesh" material="aws_robomaker_residential_ChairD_01_aws_ChairD_01" class="visual" />
+    </body>
+    <body name="aws_robomaker_residential_ChairD_01_ChairD_01_002" pos="-4.104456 0.325214 0.0" quat="0.708114273872829 0.0 0.0 -0.7060978509651167">
+      <inertial pos="-0.005218 -0.001443 0.324152" quat="0.663119 -0.163245 -0.160159 0.712722" mass="4.5" diaginertia="0.31383318 0.30898824 0.14913154" />
+      <!-- collision: aws_ChairD_01_collision.obj split into 21 convex pieces by CoACD (single-mesh convex hull was 2.9x the real volume) -->
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part1_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part2_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part3_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part4_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part5_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part6_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part7_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part8_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part9_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part10_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part11_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part12_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part13_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part14_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part15_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part16_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part17_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part18_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part19_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part20_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part21_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_aws_ChairD_01_mesh" material="aws_robomaker_residential_ChairD_01_aws_ChairD_01" class="visual" />
+    </body>
+    <body name="aws_robomaker_residential_ChairD_01_ChairD_01_003" pos="4.504456 -8.270775 0.0" quat="0.34342536461081963 0.0 0.0 0.9391799715400269">
+      <inertial pos="-0.005218 -0.001443 0.324152" quat="0.663119 -0.163245 -0.160159 0.712722" mass="4.5" diaginertia="0.31383318 0.30898824 0.14913154" />
+      <!-- collision: aws_ChairD_01_collision.obj split into 21 convex pieces by CoACD (single-mesh convex hull was 2.9x the real volume) -->
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part1_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part2_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part3_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part4_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part5_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part6_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part7_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part8_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part9_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part10_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part11_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part12_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part13_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part14_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part15_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part16_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part17_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part18_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part19_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part20_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_collision_part21_mesh" class="collision" />
+      <geom type="mesh" mesh="aws_robomaker_residential_ChairD_01_aws_ChairD_01_mesh" material="aws_robomaker_residential_ChairD_01_aws_ChairD_01" class="visual" />
+    </body>
+  </worldbody>
+</mujoco>

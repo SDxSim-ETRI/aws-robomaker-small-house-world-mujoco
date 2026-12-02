@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="aws_robomaker_residential_KitchenTable_01">
+  <compiler angle="radian" inertiafromgeom="auto" />
+  <asset>
+    <mesh file="meshes/aws_KitchenTable_01.obj" name="aws_robomaker_residential_KitchenTable_01_aws_KitchenTable_01_mesh" scale="0.010000 0.010000 0.010000" />
+    <texture name="tex_aws_robomaker_residential_KitchenTable_01_aws_KitchenTable_01" file="materials/textures/aws_KitchenTable_01.png" type="2d" />
+    <material name="aws_robomaker_residential_KitchenTable_01_aws_KitchenTable_01" texture="tex_aws_robomaker_residential_KitchenTable_01_aws_KitchenTable_01" />
+  </asset>
+  <worldbody>
+    <body name="aws_robomaker_residential_KitchenTable_01_KitchenTable_01_001" pos="-0.951173 6.55269 -6e-06" quat="0.9999944450160259 0.0 0.0 0.0033331572255561603">
+      <inertial pos="-0.000000 -0.009489 0.667964" quat="0.703443 0.710751 0.000000 0.000000" mass="12.3" diaginertia="4.633485 4.5501347 1.0584436" />
+      <!-- collision: exact axis-aligned box decomposition of aws_KitchenTable_01_collision.obj (14 boxes; its convex hull is 6.6x the real volume) -->
+      <geom type="box" class="collision" pos="0.0000 0.0000 0.7800" size="0.3600 0.9100 0.0400" />
+      <geom type="box" class="collision" pos="-0.2200 -0.6950 0.1700" size="0.0600 0.0550 0.1700" />
+      <geom type="box" class="collision" pos="-0.2200 0.6900 0.1700" size="0.0600 0.0500 0.1700" />
+      <geom type="box" class="collision" pos="-0.1150 -0.6950 0.5400" size="0.0550 0.0550 0.2000" />
+      <geom type="box" class="collision" pos="-0.1150 0.6900 0.5400" size="0.0550 0.0500 0.2000" />
+      <geom type="box" class="collision" pos="0.0600 -0.6800 0.3150" size="0.2200 0.0400 0.0250" />
+      <geom type="box" class="collision" pos="0.0600 0.6950 0.3150" size="0.2200 0.0350 0.0250" />
+      <geom type="box" class="collision" pos="0.1150 -0.6950 0.5400" size="0.0550 0.0550 0.2000" />
+      <geom type="box" class="collision" pos="0.1150 0.6900 0.5400" size="0.0550 0.0500 0.2000" />
+      <geom type="box" class="collision" pos="0.2200 -0.6950 0.1450" size="0.0600 0.0550 0.1450" />
+      <geom type="box" class="collision" pos="0.2200 -0.7350 0.3150" size="0.0600 0.0150 0.0250" />
+      <geom type="box" class="collision" pos="0.2200 0.6900 0.1450" size="0.0600 0.0500 0.1450" />
+      <geom type="box" class="collision" pos="0.2200 0.6500 0.3150" size="0.0600 0.0100 0.0250" />
+      <geom type="box" class="collision" pos="0.2200 0.7350 0.3150" size="0.0600 0.0050 0.0250" />
+      <geom type="mesh" mesh="aws_robomaker_residential_KitchenTable_01_aws_KitchenTable_01_mesh" material="aws_robomaker_residential_KitchenTable_01_aws_KitchenTable_01" class="visual" />
+    </body>
+  </worldbody>
+</mujoco>
